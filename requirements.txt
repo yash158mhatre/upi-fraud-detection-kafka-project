@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+mysql-connector-python
+kafka-python
+requests
+pandas
+joblib
+scikit-learn
+python-dotenv
